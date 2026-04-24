@@ -1,1 +1,1 @@
-# Magnum mini application génératrice de QR CODE
+# mini application génératrice de QR CODE
